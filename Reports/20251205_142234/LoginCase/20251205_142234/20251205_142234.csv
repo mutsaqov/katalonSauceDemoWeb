@@ -1,0 +1,46 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+LoginCase,Chrome 142.0.0.0,,,05-12-2025 14:22:46,05-12-2025 14:23:02,16.183s,PASSED
+,,,,,,,
+Test Cases/LoginPage/TC01_Success_Login_PositiveCase,Chrome 142.0.0.0,,,05-12-2025 14:22:46,05-12-2025 14:22:55,8.501s,PASSED
+"openBrowser("""")",Chrome 142.0.0.0,,,05-12-2025 14:22:47,05-12-2025 14:22:50,3.180s,PASSED
+maximizeWindow(),Chrome 142.0.0.0,,,05-12-2025 14:22:50,05-12-2025 14:22:50,0.165s,PASSED
+navigateToUrl(BaseUrl),Chrome 142.0.0.0,,,05-12-2025 14:22:50,05-12-2025 14:22:52,2.097s,PASSED
+waitForPageLoad(10),Chrome 142.0.0.0,,,05-12-2025 14:22:52,05-12-2025 14:22:52,0.375s,PASSED
+currentUrl = getUrl(),Chrome 142.0.0.0,,,05-12-2025 14:22:52,05-12-2025 14:22:52,0.075s,PASSED
+"verifyMatch(currentUrl, Expected_Url_Login, false)",Chrome 142.0.0.0,,,05-12-2025 14:22:52,05-12-2025 14:22:53,0.126s,PASSED
+"setText(findTestObject(""Object Repository/Page_Login_Obj/input_username""), Credential_Positive_User)",Chrome 142.0.0.0,,,05-12-2025 14:22:53,05-12-2025 14:22:53,0.837s,PASSED
+"setText(findTestObject(""Object Repository/Page_Login_Obj/input_password""), Credential_General_Pass)",Chrome 142.0.0.0,,,05-12-2025 14:22:53,05-12-2025 14:22:54,0.415s,PASSED
+"click(findTestObject(""Object Repository/Page_Login_Obj/btn_Login""))",Chrome 142.0.0.0,,,05-12-2025 14:22:54,05-12-2025 14:22:54,0.257s,PASSED
+"waitForElementPresent(findTestObject(""Object Repository/Page_Inventory_Obj/txt_AppLogo""), 5)",Chrome 142.0.0.0,,,05-12-2025 14:22:54,05-12-2025 14:22:54,0.100s,PASSED
+currentUrl = getUrl(),Chrome 142.0.0.0,,,05-12-2025 14:22:54,05-12-2025 14:22:54,0.030s,PASSED
+"verifyMatch(currentUrl, "".*"" + Expected_Url_Inventory, true)",Chrome 142.0.0.0,,,05-12-2025 14:22:54,05-12-2025 14:22:54,0.017s,PASSED
+closeBrowser(),Chrome 142.0.0.0,,,05-12-2025 14:22:54,05-12-2025 14:22:55,0.345s,PASSED
+,,,,,,,
+Test Cases/LoginPage/TC02_Failed_Login_NegativeCase,Chrome 142.0.0.0,,,05-12-2025 14:22:55,05-12-2025 14:23:02,7.300s,PASSED
+"openBrowser("""")",Chrome 142.0.0.0,,,05-12-2025 14:22:55,05-12-2025 14:22:56,1.177s,PASSED
+maximizeWindow(),Chrome 142.0.0.0,,,05-12-2025 14:22:56,05-12-2025 14:22:56,0.126s,PASSED
+navigateToUrl(BaseUrl),Chrome 142.0.0.0,,,05-12-2025 14:22:56,05-12-2025 14:22:57,1.218s,PASSED
+waitForPageLoad(10),Chrome 142.0.0.0,,,05-12-2025 14:22:57,05-12-2025 14:22:57,0.041s,PASSED
+"setText(findTestObject(""Object Repository/Page_Login_Obj/input_username""), Credential_Negative_User_Locked)",Chrome 142.0.0.0,,,05-12-2025 14:22:57,05-12-2025 14:22:58,0.409s,PASSED
+"setText(findTestObject(""Object Repository/Page_Login_Obj/input_password""), Credential_General_Pass)",Chrome 142.0.0.0,,,05-12-2025 14:22:58,05-12-2025 14:22:58,0.336s,PASSED
+"click(findTestObject(""Object Repository/Page_Login_Obj/btn_Login""))",Chrome 142.0.0.0,,,05-12-2025 14:22:58,05-12-2025 14:22:58,0.236s,PASSED
+"waitForElementPresent(findTestObject(""Object Repository/Page_Login_Obj/txt_ErrorMessage""), 5)",Chrome 142.0.0.0,,,05-12-2025 14:22:58,05-12-2025 14:22:58,0.065s,PASSED
+"actualError = getText(findTestObject(""Object Repository/Page_Login_Obj/txt_ErrorMessage""))",Chrome 142.0.0.0,,,05-12-2025 14:22:58,05-12-2025 14:22:58,0.108s,PASSED
+"verifyMatch(actualError, Credential_ErrorMsg_Locked, false)",Chrome 142.0.0.0,,,05-12-2025 14:22:58,05-12-2025 14:22:58,0.008s,PASSED
+refresh(),Chrome 142.0.0.0,,,05-12-2025 14:22:58,05-12-2025 14:22:59,0.189s,PASSED
+waitForPageLoad(5),Chrome 142.0.0.0,,,05-12-2025 14:22:59,05-12-2025 14:22:59,0.043s,PASSED
+"setText(findTestObject(""Object Repository/Page_Login_Obj/input_username""), Credential_Negative_User_Invalid)",Chrome 142.0.0.0,,,05-12-2025 14:22:59,05-12-2025 14:22:59,0.417s,PASSED
+"setText(findTestObject(""Object Repository/Page_Login_Obj/input_password""), Credential_General_Pass)",Chrome 142.0.0.0,,,05-12-2025 14:22:59,05-12-2025 14:23:00,0.425s,PASSED
+"click(findTestObject(""Object Repository/Page_Login_Obj/btn_Login""))",Chrome 142.0.0.0,,,05-12-2025 14:23:00,05-12-2025 14:23:00,0.270s,PASSED
+"waitForElementPresent(findTestObject(""Object Repository/Page_Login_Obj/txt_ErrorMessage""), 5)",Chrome 142.0.0.0,,,05-12-2025 14:23:00,05-12-2025 14:23:00,0.084s,PASSED
+"actualError1 = getText(findTestObject(""Object Repository/Page_Login_Obj/txt_ErrorMessage""))",Chrome 142.0.0.0,,,05-12-2025 14:23:00,05-12-2025 14:23:00,0.104s,PASSED
+"verifyMatch(actualError1, Credential_ErrorMsg_Invalid, false)",Chrome 142.0.0.0,,,05-12-2025 14:23:00,05-12-2025 14:23:00,0.012s,PASSED
+refresh(),Chrome 142.0.0.0,,,05-12-2025 14:23:00,05-12-2025 14:23:00,0.176s,PASSED
+waitForPageLoad(5),Chrome 142.0.0.0,,,05-12-2025 14:23:00,05-12-2025 14:23:00,0.033s,PASSED
+"setText(findTestObject(""Object Repository/Page_Login_Obj/input_username""), Credential_Positive_User)",Chrome 142.0.0.0,,,05-12-2025 14:23:00,05-12-2025 14:23:01,0.543s,PASSED
+"setText(findTestObject(""Object Repository/Page_Login_Obj/input_password""), """")",Chrome 142.0.0.0,,,05-12-2025 14:23:01,05-12-2025 14:23:01,0.317s,PASSED
+"click(findTestObject(""Object Repository/Page_Login_Obj/btn_Login""))",Chrome 142.0.0.0,,,05-12-2025 14:23:01,05-12-2025 14:23:01,0.219s,PASSED
+"waitForElementPresent(findTestObject(""Object Repository/Page_Login_Obj/txt_ErrorMessage""), 5)",Chrome 142.0.0.0,,,05-12-2025 14:23:01,05-12-2025 14:23:01,0.065s,PASSED
+"actualError2 = getText(findTestObject(""Object Repository/Page_Login_Obj/txt_ErrorMessage""))",Chrome 142.0.0.0,,,05-12-2025 14:23:01,05-12-2025 14:23:01,0.086s,PASSED
+"verifyMatch(actualError2, Credential_ErrorMsg_Empty, false)",Chrome 142.0.0.0,,,05-12-2025 14:23:01,05-12-2025 14:23:01,0.008s,PASSED
+closeBrowser(),Chrome 142.0.0.0,,,05-12-2025 14:23:01,05-12-2025 14:23:02,0.414s,PASSED

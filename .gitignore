@@ -1,0 +1,9 @@
+/bin/
+/Libs/
+/.settings/
+/.classpath
+/.project
+*.class
+*.log
+.DS_Store
+/Drivers/

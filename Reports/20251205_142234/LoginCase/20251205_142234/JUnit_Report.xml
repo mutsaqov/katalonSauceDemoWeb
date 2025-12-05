@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="LoginCase" time="16.183" tests="2" failures="0" errors="0">
+   <testsuite name="LoginCase" tests="2" failures="0" errors="0" time="16.183" skipped="0" timestamp="05-12-2025T14:22:46" hostname="Chyper - Chyper" id="Test Suites/LoginCase">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="D:\\Katalon_Studio_Free_Windows_64-9.7.6\\sauceDemoWeb\\Reports\\20251205_142234\\LoginCase\\20251205_142234"/>
+         <property name="logFiles" value="D:\\Katalon_Studio_Free_Windows_64-9.7.6\\sauceDemoWeb\\Reports\\20251205_142234\\LoginCase\\20251205_142234\\execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="Chyper - Chyper"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="9.7.6.223"/>
+         <property name="browser" value="Chrome 142.0.0.0"/>
+         <property name="hostAddress" value="192.168.0.134"/>
+         <property name="sessionId" value="3abd0c1051cf98205c998e60fb070e36"/>
+         <property name="seleniumVersion" value="3.141.59"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/LoginPage/TC01_Success_Login_PositiveCase" time="8.501" classname="Test Cases/LoginPage/TC01_Success_Login_PositiveCase" status="PASSED">
+         <system-out><![CDATA[05-12-2025T14:22:46 - [TEST_CASE][PASSED] - Test Cases/LoginPage/TC01_Success_Login_PositiveCase: Test Cases/LoginPage/TC01_Success_Login_PositiveCase
+
+05-12-2025T14:22:47 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+05-12-2025T14:22:47 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+05-12-2025T14:22:47 - [MESSAGE][INFO] - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false}']
+
+05-12-2025T14:22:47 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=PasswordLeakDetection, --disable-save-password-bubble, --disable-popup-blocking, --incognito]']
+
+05-12-2025T14:22:47 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+05-12-2025T14:22:50 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+05-12-2025T14:22:50 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+05-12-2025T14:22:50 - [MESSAGE][PASSED] - Current window maximized
+
+05-12-2025T14:22:50 - [TEST_STEP][PASSED] - navigateToUrl(BaseUrl): Navigate to 'https://www.saucedemo.com/' successfully
+
+05-12-2025T14:22:52 - [MESSAGE][PASSED] - Navigate to 'https://www.saucedemo.com/' successfully
+
+05-12-2025T14:22:52 - [TEST_STEP][PASSED] - waitForPageLoad(10): Wait for page load successfully
+
+05-12-2025T14:22:52 - [MESSAGE][PASSED] - Wait for page load successfully
+
+05-12-2025T14:22:52 - [TEST_STEP][PASSED] - currentUrl = getUrl(): Current window's url is: 'https://www.saucedemo.com/'
+
+05-12-2025T14:22:52 - [MESSAGE][PASSED] - Current window's url is: 'https://www.saucedemo.com/'
+
+05-12-2025T14:22:52 - [TEST_STEP][PASSED] - verifyMatch(currentUrl, Expected_Url_Login, false): Actual text 'https://www.saucedemo.com/' and expected text 'https://www.saucedemo.com/' are matched 
+
+05-12-2025T14:22:53 - [MESSAGE][PASSED] - Actual text 'https://www.saucedemo.com/' and expected text 'https://www.saucedemo.com/' are matched 
+
+05-12-2025T14:22:53 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login_Obj/input_username"), Credential_Positive_User): Text 'standard_user' is set on object 'Object Repository/Page_Login_Obj/input_username'
+
+05-12-2025T14:22:53 - [MESSAGE][PASSED] - Text 'standard_user' is set on object 'Object Repository/Page_Login_Obj/input_username'
+
+05-12-2025T14:22:53 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login_Obj/input_password"), Credential_General_Pass): Text 'secret_sauce' is set on object 'Object Repository/Page_Login_Obj/input_password'
+
+05-12-2025T14:22:54 - [MESSAGE][PASSED] - Text 'secret_sauce' is set on object 'Object Repository/Page_Login_Obj/input_password'
+
+05-12-2025T14:22:54 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Login_Obj/btn_Login")): Object: 'Object Repository/Page_Login_Obj/btn_Login' is clicked on
+
+05-12-2025T14:22:54 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login_Obj/btn_Login' is clicked on
+
+05-12-2025T14:22:54 - [TEST_STEP][PASSED] - waitForElementPresent(findTestObject("Object Repository/Page_Inventory_Obj/txt_AppLogo"), 5): Object 'Object Repository/Page_Inventory_Obj/txt_AppLogo' is present
+
+05-12-2025T14:22:54 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Inventory_Obj/txt_AppLogo' is present
+
+05-12-2025T14:22:54 - [TEST_STEP][PASSED] - currentUrl = getUrl(): Current window's url is: 'https://www.saucedemo.com/inventory.html'
+
+05-12-2025T14:22:54 - [MESSAGE][PASSED] - Current window's url is: 'https://www.saucedemo.com/inventory.html'
+
+05-12-2025T14:22:54 - [TEST_STEP][PASSED] - verifyMatch(currentUrl, ".*" + Expected_Url_Inventory, true): Actual text 'https://www.saucedemo.com/inventory.html' and expected text '.*inventory.html' are matched  using regular expression
+
+05-12-2025T14:22:54 - [MESSAGE][PASSED] - Actual text 'https://www.saucedemo.com/inventory.html' and expected text '.*inventory.html' are matched  using regular expression
+
+05-12-2025T14:22:54 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+05-12-2025T14:22:55 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/LoginPage/TC02_Failed_Login_NegativeCase" time="7.3" classname="Test Cases/LoginPage/TC02_Failed_Login_NegativeCase" status="PASSED">
+         <system-out><![CDATA[05-12-2025T14:22:55 - [TEST_CASE][PASSED] - Test Cases/LoginPage/TC02_Failed_Login_NegativeCase: Test Cases/LoginPage/TC02_Failed_Login_NegativeCase
+
+05-12-2025T14:22:55 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+05-12-2025T14:22:55 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+05-12-2025T14:22:55 - [MESSAGE][INFO] - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false}']
+
+05-12-2025T14:22:55 - [MESSAGE][INFO] - User set preference: ['args', '[--disable-features=PasswordLeakDetection, --disable-save-password-bubble, --disable-popup-blocking, --incognito]']
+
+05-12-2025T14:22:55 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+05-12-2025T14:22:56 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+05-12-2025T14:22:56 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+05-12-2025T14:22:56 - [MESSAGE][PASSED] - Current window maximized
+
+05-12-2025T14:22:56 - [TEST_STEP][PASSED] - navigateToUrl(BaseUrl): Navigate to 'https://www.saucedemo.com/' successfully
+
+05-12-2025T14:22:57 - [MESSAGE][PASSED] - Navigate to 'https://www.saucedemo.com/' successfully
+
+05-12-2025T14:22:57 - [TEST_STEP][PASSED] - waitForPageLoad(10): Wait for page load successfully
+
+05-12-2025T14:22:57 - [MESSAGE][PASSED] - Wait for page load successfully
+
+05-12-2025T14:22:57 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login_Obj/input_username"), Credential_Negative_User_Locked): Text 'locked_out_user' is set on object 'Object Repository/Page_Login_Obj/input_username'
+
+05-12-2025T14:22:58 - [MESSAGE][PASSED] - Text 'locked_out_user' is set on object 'Object Repository/Page_Login_Obj/input_username'
+
+05-12-2025T14:22:58 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login_Obj/input_password"), Credential_General_Pass): Text 'secret_sauce' is set on object 'Object Repository/Page_Login_Obj/input_password'
+
+05-12-2025T14:22:58 - [MESSAGE][PASSED] - Text 'secret_sauce' is set on object 'Object Repository/Page_Login_Obj/input_password'
+
+05-12-2025T14:22:58 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Login_Obj/btn_Login")): Object: 'Object Repository/Page_Login_Obj/btn_Login' is clicked on
+
+05-12-2025T14:22:58 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login_Obj/btn_Login' is clicked on
+
+05-12-2025T14:22:58 - [TEST_STEP][PASSED] - waitForElementPresent(findTestObject("Object Repository/Page_Login_Obj/txt_ErrorMessage"), 5): Object 'Object Repository/Page_Login_Obj/txt_ErrorMessage' is present
+
+05-12-2025T14:22:58 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Login_Obj/txt_ErrorMessage' is present
+
+05-12-2025T14:22:58 - [TEST_STEP][PASSED] - actualError = getText(findTestObject("Object Repository/Page_Login_Obj/txt_ErrorMessage")): Text of object 'Object Repository/Page_Login_Obj/txt_ErrorMessage' is: 'Epic sadface: Sorry, this user has been locked out.'
+
+05-12-2025T14:22:58 - [MESSAGE][PASSED] - Text of object 'Object Repository/Page_Login_Obj/txt_ErrorMessage' is: 'Epic sadface: Sorry, this user has been locked out.'
+
+05-12-2025T14:22:58 - [TEST_STEP][PASSED] - verifyMatch(actualError, Credential_ErrorMsg_Locked, false): Actual text 'Epic sadface: Sorry, this user has been locked out.' and expected text 'Epic sadface: Sorry, this user has been locked out.' are matched 
+
+05-12-2025T14:22:58 - [MESSAGE][PASSED] - Actual text 'Epic sadface: Sorry, this user has been locked out.' and expected text 'Epic sadface: Sorry, this user has been locked out.' are matched 
+
+05-12-2025T14:22:58 - [TEST_STEP][PASSED] - refresh(): Refresh successfully
+
+05-12-2025T14:22:59 - [MESSAGE][PASSED] - Refresh successfully
+
+05-12-2025T14:22:59 - [TEST_STEP][PASSED] - waitForPageLoad(5): Wait for page load successfully
+
+05-12-2025T14:22:59 - [MESSAGE][PASSED] - Wait for page load successfully
+
+05-12-2025T14:22:59 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login_Obj/input_username"), Credential_Negative_User_Invalid): Text 'teserrac' is set on object 'Object Repository/Page_Login_Obj/input_username'
+
+05-12-2025T14:22:59 - [MESSAGE][PASSED] - Text 'teserrac' is set on object 'Object Repository/Page_Login_Obj/input_username'
+
+05-12-2025T14:22:59 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login_Obj/input_password"), Credential_General_Pass): Text 'secret_sauce' is set on object 'Object Repository/Page_Login_Obj/input_password'
+
+05-12-2025T14:23:00 - [MESSAGE][PASSED] - Text 'secret_sauce' is set on object 'Object Repository/Page_Login_Obj/input_password'
+
+05-12-2025T14:23:00 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Login_Obj/btn_Login")): Object: 'Object Repository/Page_Login_Obj/btn_Login' is clicked on
+
+05-12-2025T14:23:00 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login_Obj/btn_Login' is clicked on
+
+05-12-2025T14:23:00 - [TEST_STEP][PASSED] - waitForElementPresent(findTestObject("Object Repository/Page_Login_Obj/txt_ErrorMessage"), 5): Object 'Object Repository/Page_Login_Obj/txt_ErrorMessage' is present
+
+05-12-2025T14:23:00 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Login_Obj/txt_ErrorMessage' is present
+
+05-12-2025T14:23:00 - [TEST_STEP][PASSED] - actualError1 = getText(findTestObject("Object Repository/Page_Login_Obj/txt_ErrorMessage")): Text of object 'Object Repository/Page_Login_Obj/txt_ErrorMessage' is: 'Epic sadface: Username and password do not match any user in this service'
+
+05-12-2025T14:23:00 - [MESSAGE][PASSED] - Text of object 'Object Repository/Page_Login_Obj/txt_ErrorMessage' is: 'Epic sadface: Username and password do not match any user in this service'
+
+05-12-2025T14:23:00 - [TEST_STEP][PASSED] - verifyMatch(actualError1, Credential_ErrorMsg_Invalid, false): Actual text 'Epic sadface: Username and password do not match any user in this service' and expected text 'Epic sadface: Username and password do not match any user in this service' are matched 
+
+05-12-2025T14:23:00 - [MESSAGE][PASSED] - Actual text 'Epic sadface: Username and password do not match any user in this service' and expected text 'Epic sadface: Username and password do not match any user in this service' are matched 
+
+05-12-2025T14:23:00 - [TEST_STEP][PASSED] - refresh(): Refresh successfully
+
+05-12-2025T14:23:00 - [MESSAGE][PASSED] - Refresh successfully
+
+05-12-2025T14:23:00 - [TEST_STEP][PASSED] - waitForPageLoad(5): Wait for page load successfully
+
+05-12-2025T14:23:00 - [MESSAGE][PASSED] - Wait for page load successfully
+
+05-12-2025T14:23:00 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login_Obj/input_username"), Credential_Positive_User): Text 'standard_user' is set on object 'Object Repository/Page_Login_Obj/input_username'
+
+05-12-2025T14:23:01 - [MESSAGE][PASSED] - Text 'standard_user' is set on object 'Object Repository/Page_Login_Obj/input_username'
+
+05-12-2025T14:23:01 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/Page_Login_Obj/input_password"), ""): Text '' is set on object 'Object Repository/Page_Login_Obj/input_password'
+
+05-12-2025T14:23:01 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/Page_Login_Obj/input_password'
+
+05-12-2025T14:23:01 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/Page_Login_Obj/btn_Login")): Object: 'Object Repository/Page_Login_Obj/btn_Login' is clicked on
+
+05-12-2025T14:23:01 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Login_Obj/btn_Login' is clicked on
+
+05-12-2025T14:23:01 - [TEST_STEP][PASSED] - waitForElementPresent(findTestObject("Object Repository/Page_Login_Obj/txt_ErrorMessage"), 5): Object 'Object Repository/Page_Login_Obj/txt_ErrorMessage' is present
+
+05-12-2025T14:23:01 - [MESSAGE][PASSED] - Object 'Object Repository/Page_Login_Obj/txt_ErrorMessage' is present
+
+05-12-2025T14:23:01 - [TEST_STEP][PASSED] - actualError2 = getText(findTestObject("Object Repository/Page_Login_Obj/txt_ErrorMessage")): Text of object 'Object Repository/Page_Login_Obj/txt_ErrorMessage' is: 'Epic sadface: Password is required'
+
+05-12-2025T14:23:01 - [MESSAGE][PASSED] - Text of object 'Object Repository/Page_Login_Obj/txt_ErrorMessage' is: 'Epic sadface: Password is required'
+
+05-12-2025T14:23:01 - [TEST_STEP][PASSED] - verifyMatch(actualError2, Credential_ErrorMsg_Empty, false): Actual text 'Epic sadface: Password is required' and expected text 'Epic sadface: Password is required' are matched 
+
+05-12-2025T14:23:01 - [MESSAGE][PASSED] - Actual text 'Epic sadface: Password is required' and expected text 'Epic sadface: Password is required' are matched 
+
+05-12-2025T14:23:01 - [TEST_STEP][PASSED] - closeBrowser(): Browser is closed
+
+05-12-2025T14:23:02 - [MESSAGE][PASSED] - Browser is closed]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[05-12-2025T14:22:46 - [TEST_SUITE][PASSED] - LoginCase: Test Cases/LoginPage/TC02_Failed_Login_NegativeCase]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

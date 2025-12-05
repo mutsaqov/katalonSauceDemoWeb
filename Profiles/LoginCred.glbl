@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalVariableEntities>
+   <description></description>
+   <name>LoginCred</name>
+   <tag></tag>
+   <defaultProfile>false</defaultProfile>
+   <GlobalVariableEntity>
+      <description>Base URL Saucedemo</description>
+      <initValue>'https://www.saucedemo.com/'</initValue>
+      <name>BaseUrl</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>URL expectations after succesfully drop on login page</description>
+      <initValue>'https://www.saucedemo.com/'</initValue>
+      <name>Expected_Url_Login</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Case 1: Success Login</description>
+      <initValue>'standard_user'</initValue>
+      <name>Credential_Positive_User</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Valid Password for all users</description>
+      <initValue>'secret_sauce'</initValue>
+      <name>Credential_General_Pass</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>URL expectations after succesfully login</description>
+      <initValue>'inventory.html'</initValue>
+      <name>Expected_Url_Inventory</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Case 2: Locked User</description>
+      <initValue>'locked_out_user'</initValue>
+      <name>Credential_Negative_User_Locked</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Locked users error message</description>
+      <initValue>'Epic sadface: Sorry, this user has been locked out.'</initValue>
+      <name>Credential_ErrorMsg_Locked</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Case 3: Invalid Username</description>
+      <initValue>'teserrac'</initValue>
+      <name>Credential_Negative_User_Invalid</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Invalid user error messages</description>
+      <initValue>'Epic sadface: Username and password do not match any user in this service'</initValue>
+      <name>Credential_ErrorMsg_Invalid</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Case 4: Empty Password field</description>
+      <initValue>''</initValue>
+      <name>Credential_Negative_Pass_Empty</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description>Empty password field error message</description>
+      <initValue>'Epic sadface: Password is required'</initValue>
+      <name>Credential_ErrorMsg_Empty</name>
+   </GlobalVariableEntity>
+</GlobalVariableEntities>

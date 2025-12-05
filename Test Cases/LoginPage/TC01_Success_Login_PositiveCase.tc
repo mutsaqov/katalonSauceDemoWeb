@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC01_Success_Login_PositiveCase</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>013b2d25-92d7-45c7-9597-72e1be52b325</testCaseGuid>
+</TestCaseEntity>
